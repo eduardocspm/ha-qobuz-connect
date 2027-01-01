@@ -1,0 +1,22 @@
+name: Qobuz Connect (Community)
+version: "0.1.0"
+slug: qobuz_pulse
+description: Unofficial Qobuz Connect player using the Home Assistant audio service
+url: https://github.com/eduardocspm/ha-qobuz-connect
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: manual
+init: false
+audio: true
+host_network: true
+webui: "http://[HOST]:[PORT:8689]"
+options:
+  device_name: "Qobuz-HA"
+  audio_device: "default"
+  diagnostics: false
+schema:
+  device_name: str
+  audio_device: str
+  diagnostics: bool
