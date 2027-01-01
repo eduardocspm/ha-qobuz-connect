@@ -1,0 +1,10 @@
+configuration:
+  device_name:
+    name: Nome da coluna
+    description: Nome que aparece na aplicação Qobuz.
+  audio_device:
+    name: Dispositivo de áudio
+    description: Mantém default para utilizar o serviço de áudio do Home Assistant.
+  diagnostics:
+    name: Diagnóstico de áudio
+    description: Regista informações do PulseAudio, ALSA e PortAudio no arranque.
