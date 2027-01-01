@@ -1,0 +1,10 @@
+configuration:
+  device_name:
+    name: Player name
+    description: Name shown by the Qobuz app.
+  audio_device:
+    name: Audio device
+    description: Keep default to use the Home Assistant audio service. Change only after checking diagnostics.
+  diagnostics:
+    name: Audio diagnostics
+    description: Log PulseAudio, ALSA and PortAudio information when the app starts.
